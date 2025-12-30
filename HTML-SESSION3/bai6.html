@@ -1,0 +1,104 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>BTVN6</title>
+</head>
+<body>
+    <form action="http://www.myseverr.com" method="get">
+        <table cellpadding="5">
+            <tr>
+                <td><label for="username">Họ và tên:</label></td>
+                <td><input id="username" type="text" name="username"></td>
+            </tr>
+
+            <tr>
+                <td><label for="date">Ngày sinh:</label></td>
+                <td><input id="date" type="date" name="date"></td>
+            </tr>
+
+            <tr>
+                <td><label for="gioitinh">Giới tính:</label></td>
+                <td>
+                    <input id="male" type="radio" name="gioitinh" value="male"> <label for="male">Nam</label>
+                    <input id="female" type="radio" name="gioitinh" value="female"> <label for="female">Nữ</label>
+                </td>
+            </tr>
+
+            <tr>
+                <td><label for="telephone">Số điện thoại:</label></td>
+                <td><input type="tel" id="telephone" name="telephone" pattern="[0-9]{10}"></td>
+            </tr>
+
+            <tr>
+                <td><label for="email">Email:</label></td>
+                <td><input id="email" type="email" name="email"></td>
+            </tr>
+
+            <tr>
+                <td><label for="congty">Tên công ty:</label></td>
+                <td><input id="diachi" name="diachi" type="text"></input></td> 
+            </tr>
+
+            <tr>
+                <td><label for="vaitro">Vai trò trong công ty:</label></td>
+                <td>
+                    <select name="vaitro">
+                        <option value="thanhvien1">Giáo đốc điều hành(CEO)</option>
+                        <option value="thanhvien2">Nhân viên </option>
+                        <option value="thanhvien3">Trưởng nhóm </option>
+                    </select>
+                </td>
+            </tr>
+
+            <tr>
+                <td><label for="quymo">Quy mô công ty:</label></td>
+                <td>
+                    <select name="quymo">
+                        <option value="congty1">Doanh nghiệp nhỏ </option>
+                        <option value="congty2">Doanh nghiệp vừa </option>
+                        <option value="congty3">Doanh nghiệp lớn </option>
+                    </select>
+                </td>
+            </tr>
+
+            <tr>
+                <td><label for="nganhnghe">Ngành nghề công ty:</label></td>
+                <td><input id="nganhnghe" name="nganhnghe" type="text"></input></td> 
+            </tr>
+
+            <tr>
+                <td><label for="lido">Lí do tham gia câu lạc bộ:</label></td>
+                <td><textarea id="lido" name="lido" rows="2" cols="32"></textarea></td>
+            </tr>
+            
+            <tr>
+                <td><label for="kinhnghiem">Kinh nghiệm lãnh đạo:</label></td>
+                <td><textarea id="kinhnghiem" name="kinhnghiem" rows="2" cols="32"></textarea></td>
+            </tr>
+
+            <tr>
+                <td><label for="muctieu">Mục tiêu khi tham gia câu lạc bộ:</label></td>
+                <td><textarea id="muctieu" name="muctieu" rows="2" cols="32"></textarea></td>
+            </tr>
+
+            <tr>
+                <td><label for="chuongtrinh">Chương trình sự kiện mong muốn tham gia:</label></td>
+                <td><input type="checkbox" name="networking" value="networking"><label for="networking">Networking</label>
+                <input type="checkbox" name="workshops" value="workshops"><label for="workshops">Workshops</label>
+                <input type="checkbox" name="hoithao" value="hoithao"><label for="hoithao">Hội thảo</label></td>
+            </tr>
+           
+            <tr>
+                <td><label for="dangki">Đăng kí nhận bản tin</label></td>
+                <td><input type="checkbox" name="dangki" value="yes"><label for="yes">Có</label></td>
+            </tr>
+            
+            <tr>
+                <td><button>Đăng kí hội viên</button></td>
+            </tr>
+        </table>
+    </form> 
+</body>
+</html>

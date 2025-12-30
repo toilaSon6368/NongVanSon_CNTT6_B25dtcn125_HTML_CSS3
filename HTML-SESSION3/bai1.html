@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>BTVN1</title>
+  </head>
+  <body>
+    <h1>Form Đặt Lịch Tư Vấn Học Tập</h1>
+    <form action="http://www.myseverr.com" method="get">
+      <label for="username">Họ và tên:</label>
+      <input id="username" type="text" name="username" />
+      <br />
+      <br />
+      <label for="date">Chọn ngày giờ:</label>
+      <input id="datetime-local" type="datetime-local" name="datetime-local" />
+      <br />
+      <br />
+      <label for="loaidichvu">Loại dịch vụ:</label>
+      <select name="loaidichvu">
+        <option value="tuvanhoctap">Tư vấn học tập</option>
+        <option value="huongnghiep">Hướng nghiệp</option>
+      </select>
+      <br />
+      <br />
+      <label for="ghichu">Ghi chú:</label>
+      <textarea id="ghichu" name="ghichu" rows="2" cols="20"></textarea>
+      <button>Đặt lịch</button>
+    </form>
+  </body>
+</html>
